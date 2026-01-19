@@ -22,4 +22,4 @@ I enjoy solving problems, building practical tools, and continuously improving m
 - Based in Nigeria
 
 ## 📫 Contact
-- Email: Dakgordempire@gmail.com
+- Email: dakgordempire@gmail.com
