@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Naphtali Gordon 👋
 
-<!--
-**Cyber-Gord1/Cyber-Gord1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a versatile tech professional with experience in software development and IT support.
+I enjoy solving problems, building practical tools, and continuously improving my skills.
 
-Here are some ideas to get you started:
+## 🔧 Skills & Technologies
+- Python
+- JavaScript
+- HTML & CSS
+- Git & GitHub
+- Windows & Linux OS
+- Basic Networking
+- IT Support & Troubleshooting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Projects
+- **Python Utilities** – Simple Python scripts for automation and problem-solving
+- **IT Support Toolkit** – Notes and checklists for system troubleshooting
+- **Learning Log** – Ongoing documentation of my tech learning journey
+
+## 🌍 Work Preference
+- Open to remote opportunities
+- Based in Nigeria
+
+## 📫 Contact
+- Email: Dakgordempire@gmail.com
